@@ -1,0 +1,112 @@
+[
+    {
+        "patient_id": "P001",
+        "name": "Alice Johnson",
+        "city": "New York",
+        "age": 34,
+        "gender": "Female",
+        "height": 1.65,
+        "weight": 62,
+        "bmi": 22.77,
+        "verdict": "Healthy"
+    },
+    {
+        "patient_id": "P002",
+        "name": "Brian Smith",
+        "city": "Chicago",
+        "age": 45,
+        "gender": "Male",
+        "height": 1.78,
+        "weight": 85,
+        "bmi": 26.83,
+        "verdict": "Overweight"
+    },
+    {
+        "patient_id": "P003",
+        "name": "Carla Mendes",
+        "city": "Los Angeles",
+        "age": 29,
+        "gender": "Female",
+        "height": 1.7,
+               "weight": 70,
+        "bmi": 24.22,
+        "verdict": "Healthy"
+    },
+    {
+        "patient_id": "P004",
+        "name": "Daniel Wu",
+        "city": "San Francisco",
+        "age": 52,
+        "gender": "Male",
+        "height": 1.72,
+        "weight": 95,
+        "bmi": 32.11,
+        "verdict": "Obese"
+    },
+    {
+        "patient_id": "P005",
+        "name": "Emma Davis",
+        "city": "Houston",
+        "age": 38,
+        "gender": "Female",
+        "height": 1.6,
+        "weight": 55,
+        "bmi": 21.48,
+        "verdict": "Healthy"
+    },
+    {
+        "patient_id": "P006",
+        "name": "Frank Miller",
+        "city": "Phoenix",
+        "age": 50,
+        "gender": "Male",
+        "height": 1.8,
+        "weight": 110,
+        "bmi": 33.95,
+        "verdict": "Obese"
+    },
+    {
+        "patient_id": "P007",
+        "name": "Grace Lee",
+        "city": "Seattle",
+        "age": 26,
+        "gender": "Female",
+        "height": 1.68,
+        "weight": 58,
+        "bmi": 20.55,
+        "verdict": "Healthy"
+    },
+    {
+        "patient_id": "P008",
+        "name": "Henry Thompson",
+        "city": "Miami",
+        "age": 41,
+        "gender": "Male",
+        "height": 1.75,
+        "weight": 90,
+        "bmi": 29.39,
+        "verdict": "Overweight"
+    },
+    {
+        "patient_id": "P009",
+        "name": "Isabella Costa",
+        "city": "Boston",
+        "age": 33,
+        "gender": "Female",
+        "height": 1.62,
+        "weight": 68,
+        "bmi": 25.91,
+        "verdict": "Overweight"
+    },
+    {
+        "patient_id": "P010",
+        "name": "Jack Wilson",
+        "city": "Denver",
+        "age": 47,
+        "gender": "Male",
+        "height": 1.82,
+        "weight": 78,
+        "bmi": 23.55,
+        "verdict": "Healthy"
+    }
+]
